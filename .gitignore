@@ -1,0 +1,14 @@
+# Exclude LaTeX raw files per user directive
+*.tex
+
+# Model checkpoints and binaries
+checkpoints/
+*.pth
+*.pt
+*.bin
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
